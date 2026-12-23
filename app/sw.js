@@ -1,5 +1,5 @@
-/* Synthos: modo sin conexión. Versión e65d569fa7 */
-const V = 'synthos-e65d569fa7';
+/* Synthos: modo sin conexión. Versión 04535fbfa3 */
+const V = 'synthos-04535fbfa3';
 const CORE = ['./', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 const CDN = /(^|\.)(fonts\.googleapis\.com|fonts\.gstatic\.com|cdnjs\.cloudflare\.com)$/;
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(CORE)).then(() => self.skipWaiting())); });
